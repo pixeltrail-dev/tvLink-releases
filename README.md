@@ -1,2 +1,27 @@
-# tvLink-releases
-Public tvLink Android Desktop and Phone packages and update metadata. Source remains private.
+# tvLink 安装包与更新
+
+本仓库仅公开 tvLink 独立桌面与手机投屏端的 APK、发布说明和版本信息。Android 源码仍保留在私有 `pixeltrail-dev/tvLink` 仓库。
+
+## 安装
+
+- Desktop：Android 5.0+，包名 `io.github.tvlink.desktop`。
+- Phone：Android 11+，arm64，包名 `io.github.tvlink.phone`。
+- 原 TV 0.1.27 冻结，不是独立桌面的更新包。
+
+首个带自动更新能力的 C3.10 需要手动安装；C3.9 旧包不能自动获得尚未实现的功能。
+
+## 更新规则
+
+客户端读取本仓库 `main/latest.json`，分别依据每个产品的 `versionCode` 检查，不按文件名或设计版本排序。新发布只有包名、版本、最小系统、长度与 SHA256 都有效才提示。
+
+下载必须严格匹配当前端产品、当前已安装签名及更高版本；确认系统安装前再次校验。查看、取消和失败保留更新红点，安装成功或权威版本信息确认无更新才清除。下载完成的包保留供下次确认安装。
+
+客户端不包含 GitHub 访问令牌，不自动安装另一端，不自动断开投屏。安装时可能退出应用并断开连接，需用户确认。
+
+## 私有源码仓库自动发布
+
+私有构建工作流需要专用 `PUBLIC_RELEASE_TOKEN`，只授予本公开仓库 Contents 读写权限。默认 GITHUB_TOKEN 仅访问其所属私有仓库，不能跨仓库发布。
+
+正确顺序：私有源码构建及检查 → 新建本仓库草稿 Release → 上传双端 APK → 核对全部资产 → 发布 Release → 更新 `latest.json`。失败不得写新版本提示。公开仓库禁止上传源码、混淆映射、私钥、本机配置、用户设备日志。
+
+当前公开仓库仅完成初始化，尚无 APK Release 或有效更新元数据；请勿将此文档当成安装包或声称客户端端到端升级已验收。
