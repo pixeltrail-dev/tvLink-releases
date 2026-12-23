@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "release": "v0.2.0-c310",
+  "products": {
+    "desktop": {
+      "product": "desktop",
+      "packageName": "io.github.tvlink.desktop",
+      "versionName": "0.2.0-c310",
+      "versionCode": 34,
+      "minSdk": 21,
+      "title": "tvLink 0.2.0-c310",
+      "notes": "双端更新入口与新版本提示；下载校验和用户确认安装。保持投屏与已有设置。",
+      "url": "https://github.com/pixeltrail-dev/tvLink-releases/releases/download/v0.2.0-c310/tvLink-Desktop-v0.2.0-c310.apk",
+      "sha256": "f4ab2d1c0b571b034bc83e30be12a8601c28ea837df671846a2e640bc80ae268",
+      "bytes": 11790740
+    },
+    "phone": {
+      "product": "phone",
+      "packageName": "io.github.tvlink.phone",
+      "versionName": "0.2.0-c310",
+      "versionCode": 52,
+      "minSdk": 30,
+      "title": "tvLink 0.2.0-c310",
+      "notes": "双端更新入口与新版本提示；下载校验和用户确认安装。保持投屏与已有设置。",
+      "url": "https://github.com/pixeltrail-dev/tvLink-releases/releases/download/v0.2.0-c310/tvLink-Phone-v0.2.0-c310.apk",
+      "sha256": "23d0bd0e621d24ef75b8e1dcc9dc20bb43fa06ea1cf76bf0182494b37f943998",
+      "bytes": 10321750
+    }
+  }
+}
